@@ -1,0 +1,379 @@
+
+/* =========================
+   EVENTS PAGE
+========================= */
+
+.events-page {
+  width: 100%;
+  padding: 25px 22px 130px;
+  box-sizing: border-box;
+  color: white;
+}
+
+/* Page introduction */
+
+.events-page .page-intro {
+  margin-bottom: 24px;
+}
+
+.events-page .page-intro .eyebrow {
+  margin-bottom: 10px;
+  color: #FFD0D0;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.7px;
+}
+
+.events-page .page-intro h1 {
+  margin: 0 0 12px;
+  color: white;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 850;
+  line-height: 1.15;
+}
+
+.events-page .page-intro > p:last-child {
+  max-width: 650px;
+  color: rgba(255,255,255,0.82);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+/* Search bar */
+
+.event-search {
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  padding: 0 17px;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  background: white;
+  color: var(--primary);
+  box-shadow: 0 5px 15px rgba(40,0,0,0.1);
+}
+
+.event-search > span {
+  font-size: 24px;
+}
+
+.event-search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #202027;
+  font: inherit;
+  font-size: 14px;
+}
+
+.event-search input::placeholder {
+  color: #9999A3;
+}
+
+/* Category filters */
+
+.event-filters {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  padding-bottom: 5px;
+  scrollbar-width: none;
+}
+
+.event-filters::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-chip {
+  flex: 0 0 auto;
+  padding: 10px 18px;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 30px;
+  background: rgba(255,255,255,0.12);
+  color: white;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.filter-chip:hover {
+  background: rgba(255,255,255,0.25);
+}
+
+.filter-chip.selected {
+  border-color: white;
+  background: white;
+  color: var(--primary);
+  font-weight: 800;
+}
+
+/* Results heading */
+
+.events-results-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.events-results-heading h2 {
+  margin: 0;
+  color: white;
+  font-size: 23px;
+  font-weight: 850;
+}
+
+.events-results-heading > span {
+  color: rgba(255,255,255,0.8);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Events grid */
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.event-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 19px;
+  background: white;
+  color: #202027;
+  box-shadow: 0 8px 22px rgba(40,0,0,0.16);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(40,0,0,0.23);
+}
+
+/* Event image */
+
+.event-image-wrap {
+  position: relative;
+  height: 215px;
+  overflow: hidden;
+  background: #eee;
+}
+
+.event-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.event-card:hover .event-image {
+  transform: scale(1.04);
+}
+
+.event-category {
+  position: absolute;
+  top: 13px;
+  left: 13px;
+  padding: 6px 11px;
+  border-radius: 30px;
+  background: #A60308;
+  color: white;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.featured-label {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.95);
+  color: #A60308;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+/* Event information */
+
+.event-card-body {
+  padding: 17px;
+}
+
+.event-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 11px;
+  color: #8A8A95;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.event-card-body h3 {
+  margin: 0 0 9px;
+  color: #202027;
+  font-size: 19px;
+  font-weight: 850;
+  line-height: 1.3;
+}
+
+.event-card-body > p {
+  min-height: 42px;
+  margin: 0 0 17px;
+  color: #737783;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Event footer */
+
+.event-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 13px;
+  border-top: 1px solid #eeeef0;
+}
+
+.event-card-footer > span {
+  min-width: 0;
+  overflow: hidden;
+  color: #777783;
+  font-size: 11px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.event-card-footer button {
+  flex: 0 0 auto;
+  padding: 10px 13px;
+  border: none;
+  border-radius: 10px;
+  background: #A60308;
+  color: white;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.event-card-footer button:hover {
+  background: #790207;
+}
+
+/* Empty search result */
+
+.empty-events {
+  padding: 40px 20px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 18px;
+  background: rgba(255,255,255,0.1);
+  color: white;
+  text-align: center;
+}
+
+.empty-events > span {
+  font-size: 32px;
+}
+
+.empty-events h3 {
+  margin: 12px 0 8px;
+  color: white;
+  font-size: 18px;
+}
+
+.empty-events p {
+  color: rgba(255,255,255,0.8);
+  font-size: 13px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .events-page {
+    padding: 20px 13px 135px;
+  }
+
+  .events-page .page-intro {
+    margin-bottom: 20px;
+  }
+
+  .events-page .page-intro h1 {
+    font-size: 29px;
+  }
+
+  .events-page .page-intro > p:last-child {
+    font-size: 13px;
+  }
+
+  .event-filters {
+    gap: 8px;
+    margin-bottom: 23px;
+  }
+
+  .filter-chip {
+    padding: 9px 15px;
+    font-size: 12px;
+  }
+
+  .events-results-heading h2 {
+    font-size: 19px;
+  }
+
+  .events-results-heading > span {
+    font-size: 11px;
+  }
+
+  .events-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .event-image-wrap {
+    height: 215px;
+  }
+
+  .event-card-body {
+    padding: 15px;
+  }
+
+  .event-card-body h3 {
+    font-size: 18px;
+  }
+}
+
+
+
+/* Suppression du contour blanc des cartes */
+.event-card {
+  border: none !important;
+  outline: none !important;
+  box-shadow: 0 8px 22px rgba(40, 0, 0, 0.20);
+}
+
+/* Évite les contours autour des images */
+.event-image-wrap,
+.event-image {
+  border: none !important;
+  outline: none !important;
+}
+
+/* Conserve les coins arrondis */
+.event-card {
+  overflow: hidden;
+  border-radius: 19px;
+}

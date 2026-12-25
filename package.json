@@ -11,5 +11,14 @@
     "dev:frontend": "npm run dev --workspace=frontend",
     "dev:backend": "npm run start:dev --workspace=backend"
   },
-  "overrides": {}
+  "overrides": {},
+  "allowScripts": {
+    "@prisma/engines@7.10.1": true,
+    "prisma@7.10.1": true
+  },
+  "devDependencies": {
+    "@rolldown/binding-win32-x64-msvc": "^1.5.1",
+    "@unplugin-pwa/vite": "^0.0.13",
+    "lightningcss-win32-x64-msvc": "^1.33.0"
+  }
 }
